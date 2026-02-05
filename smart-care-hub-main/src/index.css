@@ -1,0 +1,155 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Hospital Management System Design System
+   Healthcare-focused palette: Teal, Blue, Green
+   Clean, trustworthy, professional
+*/
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 210 20% 20%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 210 20% 20%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 20% 20%;
+
+    /* Primary: Teal - Trust & Calm */
+    --primary: 168 76% 36%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Secondary: Soft Blue - Professional */
+    --secondary: 210 100% 96%;
+    --secondary-foreground: 210 40% 30%;
+
+    /* Muted backgrounds */
+    --muted: 180 20% 96%;
+    --muted-foreground: 210 10% 45%;
+
+    /* Accent: Light Green - Health & Vitality */
+    --accent: 160 84% 39%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 210 20% 90%;
+    --input: 210 20% 90%;
+    --ring: 168 76% 36%;
+
+    --radius: 0.75rem;
+
+    /* Healthcare specific tokens */
+    --healthcare-teal: 168 76% 36%;
+    --healthcare-blue: 217 91% 60%;
+    --healthcare-green: 160 84% 39%;
+    --healthcare-light-blue: 200 100% 97%;
+    --healthcare-light-green: 160 60% 95%;
+    --healthcare-light-teal: 168 60% 95%;
+
+    /* Gradients */
+    --gradient-healthcare: linear-gradient(135deg, hsl(168 76% 36%) 0%, hsl(217 91% 60%) 100%);
+    --gradient-hero: linear-gradient(135deg, hsl(200 100% 97%) 0%, hsl(168 60% 95%) 50%, hsl(160 60% 95%) 100%);
+    --gradient-card: linear-gradient(180deg, hsl(0 0% 100%) 0%, hsl(180 20% 98%) 100%);
+
+    /* Shadows */
+    --shadow-card: 0 4px 20px -4px hsl(210 20% 20% / 0.08);
+    --shadow-card-hover: 0 8px 30px -4px hsl(168 76% 36% / 0.15);
+    --shadow-button: 0 4px 14px -4px hsl(168 76% 36% / 0.4);
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 210 20% 25%;
+    --sidebar-primary: 168 76% 36%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 168 60% 95%;
+    --sidebar-accent-foreground: 168 76% 30%;
+    --sidebar-border: 210 20% 92%;
+    --sidebar-ring: 168 76% 36%;
+  }
+
+  .dark {
+    --background: 210 30% 8%;
+    --foreground: 210 20% 95%;
+
+    --card: 210 30% 12%;
+    --card-foreground: 210 20% 95%;
+
+    --popover: 210 30% 12%;
+    --popover-foreground: 210 20% 95%;
+
+    --primary: 168 76% 45%;
+    --primary-foreground: 210 30% 8%;
+
+    --secondary: 210 30% 18%;
+    --secondary-foreground: 210 20% 90%;
+
+    --muted: 210 30% 18%;
+    --muted-foreground: 210 15% 60%;
+
+    --accent: 160 70% 45%;
+    --accent-foreground: 210 30% 8%;
+
+    --destructive: 0 70% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 210 30% 20%;
+    --input: 210 30% 20%;
+    --ring: 168 76% 45%;
+
+    --healthcare-teal: 168 76% 45%;
+    --healthcare-blue: 217 91% 65%;
+    --healthcare-green: 160 70% 45%;
+    --healthcare-light-blue: 210 30% 15%;
+    --healthcare-light-green: 160 30% 12%;
+    --healthcare-light-teal: 168 30% 12%;
+
+    --sidebar-background: 210 30% 10%;
+    --sidebar-foreground: 210 20% 90%;
+    --sidebar-primary: 168 76% 45%;
+    --sidebar-primary-foreground: 210 30% 8%;
+    --sidebar-accent: 168 30% 15%;
+    --sidebar-accent-foreground: 168 60% 80%;
+    --sidebar-border: 210 30% 18%;
+    --sidebar-ring: 168 76% 45%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+@layer utilities {
+  .healthcare-gradient {
+    background: var(--gradient-healthcare);
+  }
+
+  .hero-gradient {
+    background: var(--gradient-hero);
+  }
+
+  .card-shadow {
+    box-shadow: var(--shadow-card);
+  }
+
+  .card-shadow-hover {
+    box-shadow: var(--shadow-card-hover);
+  }
+
+  .text-gradient {
+    background: var(--gradient-healthcare);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+}
